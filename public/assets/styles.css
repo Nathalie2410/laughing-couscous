@@ -58,7 +58,7 @@ p{margin:0 0 1.18em}
 .pt-inner{position:relative;display:flex;justify-content:flex-end}
 .pt-main{width:64%;padding-bottom:13vw}
 .pt-extra{position:relative;isolation:isolate;padding-bottom:3.4vw;min-height:31vw}
-.hyrox-photo{right:0;bottom:0;width:38%;height:53vw;object-position:center;mask-image:linear-gradient(90deg,transparent,#000 12%)}
+.hyrox-photo{right:0;bottom:0;width:38%;height:min(53vw,100%);object-position:center;mask-image:linear-gradient(90deg,transparent,#000 12%)}
 .pt-extra-copy{width:61%;position:relative}
 .actions{display:flex;align-items:center;flex-wrap:wrap;gap:clamp(16px,2.8vw,60px)}
 .company{grid-template-columns:40% 1fr;gap:4.65vw;margin-bottom:13.5vw;align-items:center}
